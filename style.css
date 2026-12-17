@@ -1,0 +1,10 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f7f3ec; }
+main { max-width: 1440px; margin: 0 auto; }
+section { position: relative; }
+img, svg { display: block; width: 100%; height: auto; }
+svg { position: absolute; inset: 0; height: 100%; }
+text { fill: transparent; font-family: sans-serif; white-space: pre; }
+rect { fill: transparent; cursor: pointer; }
+a:focus-visible rect { stroke: #8b1e1e; stroke-width: 3; }
+::selection { background: rgba(139, 30, 30, 0.3); }
